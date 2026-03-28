@@ -4,7 +4,7 @@ crayons
 pypresence
 FortniteAPIAsync
 aiofiles
-cryptography==3.2.1
+cryptography==46.0.6
 aioconsole
 pytz
 tzdata
